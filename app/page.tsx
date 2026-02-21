@@ -32,6 +32,7 @@ import {
   FiLayers,
   FiTerminal,
   FiChevronRight,
+  FiExternalLink,
 } from 'react-icons/fi'
 
 // --- Constants ---
@@ -459,6 +460,20 @@ export default function Page() {
             </div>
 
             <div className="flex items-center gap-4">
+              {/* View Cart Link */}
+              <a
+                href="https://humanmade.jp/cart"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-1.5 px-3 py-1.5 bg-[hsl(52,100%,62%)] text-[hsl(70,10%,10%)] text-xs font-mono font-bold rounded-none hover:bg-[hsl(52,100%,72%)] transition-colors"
+              >
+                <FiShoppingCart className="w-3.5 h-3.5" />
+                View Cart
+                <FiExternalLink className="w-3 h-3" />
+              </a>
+
+              <Separator orientation="vertical" className="h-6 bg-border" />
+
               {/* Sample Data Toggle */}
               <div className="flex items-center gap-2">
                 <Label htmlFor="sample-toggle" className="text-xs font-mono text-muted-foreground cursor-pointer">Sample Data</Label>
