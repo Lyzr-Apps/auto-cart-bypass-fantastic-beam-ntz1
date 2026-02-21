@@ -1,0 +1,21 @@
+{
+  "agents": {
+    "auto_cart_agent": {
+      "agent_id": "6999dd78fb33449221e80635",
+      "name": "Auto-Cart Agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.2,
+      "top_p": 1,
+      "capabilities": {
+        "image_output": false,
+        "voice": false,
+        "file_output": false,
+        "knowledge_base": false,
+        "scheduled": false
+      }
+    }
+  },
+  "workflow_id": "humanmade_auto_cart",
+  "status": "created"
+}

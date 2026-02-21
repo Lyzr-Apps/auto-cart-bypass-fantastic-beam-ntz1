@@ -1,0 +1,32 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Auto Add to Cart Button Click",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "auto_cart_agent",
+      "type": "Agent",
+      "label": "Auto-Cart Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Cart Payload / Confirmation",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "auto_cart_agent"
+    },
+    {
+      "source": "auto_cart_agent",
+      "target": "output_node"
+    }
+  ]
+}

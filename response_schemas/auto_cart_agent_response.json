@@ -1,0 +1,54 @@
+{
+  "agent_name": "Auto-Cart Agent",
+  "agent_id": "6999dd78fb33449221e80635",
+  "description": "Analyzes humanmade.jp product page DOM to extract product IDs, variant data, and cart API endpoints. Generates the correct add-to-cart request payload that bypasses front-end \"Notify Me\" and \"Sold Out\" UI restrictions. Determines post-add behavior based on user settings.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "product_id": "string",
+      "variant_id": "string",
+      "product_name": "string",
+      "endpoint_url": "string",
+      "request_method": "string",
+      "headers": {
+        "content_type": "string",
+        "csrf_token": "string"
+      },
+      "payload": {
+        "product_id": "string",
+        "variant_id": "string",
+        "quantity": "string"
+      },
+      "stock_status": "string",
+      "stock_message": "string",
+      "recommended_action": "string",
+      "action_message": "string",
+      "success_probability": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "product_id": "The extracted product identifier",
+      "variant_id": "The selected variant identifier",
+      "product_name": "Name of the product",
+      "endpoint_url": "The cart API endpoint URL",
+      "request_method": "HTTP method (POST)",
+      "headers": {
+        "content_type": "Content-Type header value",
+        "csrf_token": "CSRF/authenticity token extracted from the page"
+      },
+      "payload": {
+        "product_id": "Product ID for the request body",
+        "variant_id": "Variant ID for the request body",
+        "quantity": "Quantity to add"
+      },
+      "stock_status": "One of: bypassable, available, or truly_unavailable",
+      "stock_message": "Human-readable stock status explanation",
+      "recommended_action": "One of: silent_add or auto_checkout",
+      "action_message": "User-facing confirmation or error message",
+      "success_probability": "Estimated likelihood of successful cart addition"
+    }
+  }
+}
